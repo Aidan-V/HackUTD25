@@ -1,0 +1,13 @@
+name: tailwind-setup
+run-name: ${{ github.actor }} is learning GitHub Actions
+on: [push]
+jobs:
+  install-and-check-tailwind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install -g tailwindcss
+      - run: tailwindcss -v
