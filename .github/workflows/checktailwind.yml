@@ -10,4 +10,4 @@ jobs:
         with:
           node-version: '20'
       - run: npm install -g tailwindcss
-      - run: tailwindcss -v
+      - run: npm list tailwindcss
